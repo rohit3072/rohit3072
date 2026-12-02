@@ -132,18 +132,21 @@ A web-based platform designed to help students and working professionals find co
 
 ---
 
+
 ## 🌐 Connect With Me
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/rohit-roy-069173270/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="https://github.com/rohit3072">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://nestmatch-fnwc.onrender.com/">
-    <img src="https://img.shields.io/badge/NestMatch-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white" />
+    <img src="https://img.shields.io/badge/NestMatch-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="NestMatch" />
   </a>
 </p>
 
----
 
 <h3 align="center">"Build. Learn. Improve. Repeat."</h3>
 
