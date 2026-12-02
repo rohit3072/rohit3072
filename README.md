@@ -71,7 +71,12 @@ A web-based platform designed to help students and working professionals find co
 
 **Tech Stack:** Python, Django, JavaScript, HTML, CSS, Bootstrap
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-00C853?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nestmatch-fnwc.onrender.com/)
+
+![Status](https://img.shields.io/badge/Status-Live-00C853?style=for-the-badge)
+![Repository](https://img.shields.io/badge/Source%20Code-Private-555555?style=for-the-badge&logo=github)
+
+> NestMatch is an independently developed project with a live deployment. Its source code is currently private.
+
 
 [![Source Code](https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rohit3072/NestMatch)
 
